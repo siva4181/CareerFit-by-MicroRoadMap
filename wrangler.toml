@@ -1,0 +1,12 @@
+name = "careerfit-worker"
+main = "worker.ts"
+compatibility_date = "2026-03-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+[vars]
+# Configure primary and fallback Gemini API keys:
+# Set via: wrangler secret put GEMINI_API_KEY
+# Fallback keys (JSON array): wrangler secret put GEMINI_API_KEYS

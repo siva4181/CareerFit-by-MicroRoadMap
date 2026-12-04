@@ -1,0 +1,246 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #111827;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+  }
+
+  html.dark {
+    color: #F1F5F9;
+    background-color: #090E1A;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.careerfit-wave-bg {
+  background-color: #f5f8ff;
+  background-image:
+    radial-gradient(ellipse 115% 92% at 95% 68%, rgba(227, 237, 255, 0.85) 0%, rgba(227, 237, 255, 0.85) 51%, rgba(245, 248, 255, 0) 51.6%),
+    radial-gradient(ellipse 80% 60% at 10% 18%, rgba(235, 243, 255, 0.7) 0%, rgba(245, 248, 255, 0) 65%);
+}
+
+html.dark .careerfit-wave-bg {
+  background-color: #090E1A;
+  background-image:
+    radial-gradient(ellipse 115% 92% at 95% 68%, rgba(30, 58, 138, 0.22) 0%, rgba(30, 58, 138, 0.22) 51%, rgba(9, 14, 26, 0) 51.6%),
+    radial-gradient(ellipse 80% 60% at 10% 18%, rgba(91, 70, 246, 0.14) 0%, rgba(9, 14, 26, 0) 65%);
+}
+
+/* Comprehensive Night Mode Theme across Public & Workspace pages */
+html.dark body {
+  background-color: #090E1A;
+  color: #F1F5F9;
+}
+
+html.dark :is(.bg-white):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  background-color: #0F172A;
+}
+
+html.dark :is(.bg-white\/95):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  background-color: rgba(15, 23, 42, 0.92);
+}
+
+html.dark :is(.bg-\[\#F9FAFB\], .bg-\[\#FCFCFD\], .bg-\[\#F8FAFC\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  background-color: #162033;
+}
+
+html.dark :is(.bg-\[\#F9FAFB\]\/50, .bg-\[\#F9FAFB\]\/70):not(.print-only-sheet):not(.print-only-sheet *) {
+  background-color: rgba(22, 32, 51, 0.68);
+}
+
+html.dark :is(.bg-\[\#F3F4F6\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  background-color: #1E293B;
+}
+
+html.dark :is(.bg-\[\#111827\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  background-color: #2563EB;
+}
+
+html.dark :is(.bg-gradient-to-r, .bg-gradient-to-br):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  background-image: linear-gradient(135deg, #131C31 0%, #1A2742 100%);
+}
+
+/* Dark-adapted pastel callouts & status badges */
+html.dark :is(.bg-\[\#EFF6FF\], .bg-\[\#EFF6FF\]\/60, .bg-\[\#DBEAFE\]):not(.print-only-sheet):not(.print-only-sheet *) {
+  background-color: rgba(37, 99, 235, 0.16);
+}
+
+html.dark :is(.bg-\[\#ECFDF5\], .bg-\[\#ECFDF5\]\/40, .bg-\[\#ECFDF5\]\/70, .bg-\[\#D1FAE5\]):not(.print-only-sheet):not(.print-only-sheet *) {
+  background-color: rgba(5, 150, 105, 0.17);
+}
+
+html.dark :is(.bg-\[\#F5F3FF\], .bg-\[\#F5F3FF\]\/60, .bg-\[\#F5F3FF\]\/80, .bg-\[\#EEF2FF\], .bg-\[\#EEF2FF\]\/70, .bg-\[\#EDE9FE\]):not(.print-only-sheet):not(.print-only-sheet *) {
+  background-color: rgba(91, 70, 246, 0.18);
+}
+
+html.dark :is(.bg-\[\#FFFBEB\], .bg-\[\#FFFBEB\]\/60):not(.print-only-sheet):not(.print-only-sheet *) {
+  background-color: rgba(217, 119, 6, 0.16);
+}
+
+html.dark :is(.bg-\[\#FFF7ED\], .bg-\[\#FFEDD5\]):not(.print-only-sheet):not(.print-only-sheet *) {
+  background-color: rgba(234, 88, 12, 0.16);
+}
+
+html.dark :is(.bg-\[\#FEF2F2\], .bg-\[\#FEF2F2\]\/70):not(.print-only-sheet):not(.print-only-sheet *) {
+  background-color: rgba(220, 38, 38, 0.17);
+}
+
+/* Dark borders */
+html.dark :is(.border-\[\#E5E7EB\], .border-\[\#F3F4F6\], .border-\[\#D1D5DB\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  border-color: #243045;
+}
+
+html.dark :is(.border-\[\#DBEAFE\], .border-\[\#BFDBFE\]):not(.print-only-sheet):not(.print-only-sheet *) {
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+html.dark :is(.border-\[\#A7F3D0\], .border-\[\#A7F3D0\]\/70):not(.print-only-sheet):not(.print-only-sheet *) {
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+html.dark :is(.border-\[\#DDD6FE\], .border-\[\#5B46F6\]\/15, .border-\[\#5B46F6\]\/25):not(.print-only-sheet):not(.print-only-sheet *) {
+  border-color: rgba(139, 92, 246, 0.35);
+}
+
+html.dark :is(.border-\[\#FDE68A\], .border-\[\#FCD34D\]):not(.print-only-sheet):not(.print-only-sheet *) {
+  border-color: rgba(245, 158, 11, 0.38);
+}
+
+html.dark :is(.border-\[\#FECACA\]):not(.print-only-sheet):not(.print-only-sheet *) {
+  border-color: rgba(248, 113, 113, 0.35);
+}
+
+html.dark .divide-\[\#E5E7EB\] > :not(:first-child) {
+  border-color: #243045;
+}
+
+/* Dark high-contrast typography */
+html.dark :is(.text-\[\#111827\], .text-\[\#1F2937\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  color: #F8FAFC;
+}
+
+html.dark :is(.text-\[\#374151\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  color: #E2E8F0;
+}
+
+html.dark :is(.text-\[\#4B5563\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  color: #CBD5E1;
+}
+
+html.dark :is(.text-\[\#6B7280\], .text-\[\#9CA3AF\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  color: #94A3B8;
+}
+
+html.dark :is(.text-\[\#1D4ED8\], .text-\[\#1E3A8A\], .text-\[\#1E40AF\], .text-\[\#2563EB\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  color: #60A5FA;
+}
+
+html.dark :is(.text-\[\#047857\], .text-\[\#059669\], .text-\[\#065F46\], .text-\[\#0C4E32\], .text-\[\#0F523D\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  color: #34D399;
+}
+
+html.dark :is(.text-\[\#5B46F6\], .text-\[\#7C3AED\], .text-\[\#4A267E\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  color: #A78BFA;
+}
+
+html.dark :is(.text-\[\#92400E\], .text-\[\#B45309\], .text-\[\#78350F\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  color: #FBBF24;
+}
+
+html.dark :is(.text-\[\#B91C1C\], .text-\[\#991B1B\], .text-\[\#7F1D1D\], .text-\[\#DC2626\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  color: #F87171;
+}
+
+html.dark :is(.text-\[\#EA580C\], .text-\[\#6B2D13\]):not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  color: #FB923C;
+}
+
+/* Dark hover surfaces */
+html.dark :is(.hover\:bg-\[\#F9FAFB\], .hover\:bg-\[\#F3F4F6\], .hover\:bg-\[\#F8FAFC\]):hover:not(.print-only-sheet):not(.print-only-sheet *):not(.theme-preserve):not(.theme-preserve *) {
+  background-color: #1E293B;
+}
+
+html.dark :is(.hover\:bg-\[\#DBEAFE\]):hover:not(.print-only-sheet):not(.print-only-sheet *) {
+  background-color: rgba(37, 99, 235, 0.25);
+}
+
+html.dark :is(.hover\:bg-\[\#EDE9FE\], .hover\:bg-\[\#EEF2FF\]):hover:not(.print-only-sheet):not(.print-only-sheet *) {
+  background-color: rgba(91, 70, 246, 0.26);
+}
+
+html.dark :is(.hover\:text-\[\#111827\]):hover:not(.print-only-sheet):not(.print-only-sheet *) {
+  color: #FFFFFF;
+}
+
+/* Dark inputs, selects, and textareas */
+html.dark :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]), textarea, select):not(.print-only-sheet *) {
+  background-color: #0B1220;
+  color: #F1F5F9;
+  border-color: #334155;
+}
+
+html.dark :is(input, textarea)::placeholder {
+  color: #94A3B8;
+}
+
+/* Keep printable Resume A4 paper sheet crisp white even in Night Mode */
+html.dark .print-only-sheet {
+  background-color: #FFFFFF;
+  color: #111827;
+  border-color: #334155;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+/* Print-ready A4 PDF export styling */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #111827 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

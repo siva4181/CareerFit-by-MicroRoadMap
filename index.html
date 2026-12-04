@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CareerFit – AI Resume Builder, ATS Checker &amp; Optimizer</title>
+    <meta name="description" content="Check role fit, track missing ATS keywords, rewrite STAR bullets honestly, and export a free ATS-safe PDF resume with CareerFit by MicroRoadmap." />
+    <meta name="keywords" content="AI resume builder, ATS resume checker, resume keyword tracker, STAR resume optimizer, free ATS PDF resume, fresher resume maker, CareerFit MicroRoadmap" />
+    <link rel="canonical" href="https://resume.microroadmap.com/" />
+    <meta property="og:title" content="CareerFit – AI Resume Builder, ATS Checker &amp; Optimizer" />
+    <meta property="og:description" content="Check role fit, track missing ATS keywords, rewrite STAR bullets honestly, and export a free ATS-safe PDF resume with CareerFit by MicroRoadmap." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CareerFit by MicroRoadmap" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CareerFit – AI Resume Builder, ATS Checker &amp; Optimizer" />
+    <meta name="twitter:description" content="Check role fit, track missing ATS keywords, rewrite STAR bullets honestly, and export a free ATS-safe PDF resume." />
+    <meta name="theme-color" content="#5B46F6" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="CareerFit" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      /* Critical inline CSS for zero-FOUC instant first paint */
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+        color: #111827;
+        font-family: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      html.dark, html.dark body {
+        background-color: #090E1A;
+        color: #F1F5F9;
+      }
+      #root { min-height: 100vh; }
+    </style>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('careerfit_theme_mode');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+            document.documentElement.setAttribute('data-theme', 'dark');
+          } else {
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-[#111827] antialiased selection:bg-[#5B46F6]/15 selection:text-[#3E2CE0]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

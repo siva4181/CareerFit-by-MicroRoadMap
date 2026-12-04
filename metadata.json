@@ -1,0 +1,6 @@
+{
+  "name": "CareerFit by MicroRoadmap",
+  "description": "AI Resume Builder, ATS Score Checker, Keyword Tracker, and Resume Optimizer for freshers and working professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
